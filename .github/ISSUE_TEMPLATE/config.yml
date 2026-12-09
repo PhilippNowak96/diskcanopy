@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Missing or wrong folder explanation
+    url: https://github.com/PhilippNowak96/diskcanopy-rules/issues/new/choose
+    about: Folders and their explanations live in the open rules repository
+  - name: Security problem
+    url: https://philippnowak96.github.io/diskcanopy/legal.html
+    about: Please write by e-mail instead of opening a public issue

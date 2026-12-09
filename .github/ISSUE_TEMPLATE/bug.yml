@@ -1,0 +1,32 @@
+name: Bug report
+description: Something in DiskCanopy doesn't work as it should
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: DiskCanopy version
+      description: DiskCanopy › About DiskCanopy
+      placeholder: e.g. 0.3 (202612092230)
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac
+      placeholder: e.g. macOS 26.2, MacBook Air M3
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Crash report or cleanup log
+      description: Optional. Remove user names and other private details from paths first.
+      render: text

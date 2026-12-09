@@ -1,0 +1,14 @@
+# DiskCanopy
+
+> DiskCanopy is a free, native disk space analyzer for macOS 15 or later (Apple silicon and Intel) by Philipp Nowak. It shows the disk as a treemap, explains more than 130 folders that macOS, apps and developer tools create, recommends what can safely be removed, and moves items to the Trash only after the user confirms. It works offline: no account, no analytics, no uploads. It is inspired by Disk Inventory X but is a separate app.
+
+## Pages
+
+- [DiskCanopy](https://philippnowak96.github.io/diskcanopy/): features, FAQ and download
+- [Folder Guide](https://philippnowak96.github.io/diskcanopy/folders.html): every folder DiskCanopy recognizes, what it is, whether it is safe to delete, and what to do about it
+- [Privacy Policy](https://philippnowak96.github.io/diskcanopy/privacy.html): what the app and the website do with data
+
+## Optional
+
+- [Folder rules on GitHub](https://github.com/PhilippNowak96/diskcanopy-rules): the open rule files the Folder Guide is generated from
+- [Buy me a coffee](https://philippnowak96.github.io/diskcanopy/coffee.html)

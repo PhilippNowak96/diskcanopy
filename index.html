@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DiskCanopy – Free Disk Space Analyzer for Mac</title>
+  <meta name="description" content="DiskCanopy is a free disk space analyzer for the Mac. See what fills your disk as a treemap, learn what folders like Xcode caches are, and clean up safely.">
+  <link rel="canonical" href="https://philippnowak96.github.io/diskcanopy/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DiskCanopy">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://philippnowak96.github.io/diskcanopy/">
+  <meta property="og:title" content="DiskCanopy – Free Disk Space Analyzer for Mac">
+  <meta property="og:description" content="DiskCanopy is a free disk space analyzer for the Mac. See what fills your disk as a treemap, learn what folders like Xcode caches are, and clean up safely.">
+  <meta property="og:image" content="https://philippnowak96.github.io/diskcanopy/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DiskCanopy: see what fills your disk – and what can safely go. A treemap of folders next to the app icon.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "DiskCanopy",
+    "url": "https://philippnowak96.github.io/diskcanopy/",
+    "description": "DiskCanopy is a free disk space analyzer for the Mac. See what fills your disk as a treemap, learn what folders like Xcode caches are, and clean up safely.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "macOS 15 or later",
+    "image": "https://philippnowak96.github.io/diskcanopy/images/apple-touch-icon.png",
+    "screenshot": "https://philippnowak96.github.io/diskcanopy/images/treemap.png",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "isAccessibleForFree": true,
+    "author": {
+      "@type": "Person",
+      "name": "Philipp Nowak",
+      "url": "https://www.philipp-nowak.com"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="hero">
+    <div class="wrap">
+      <header class="site on-dark">
+        <a class="brand" href="./"><img src="images/icon-68.webp" width="34" height="34" alt="">DiskCanopy</a>
+        <nav><a href="folders.html">Folder Guide</a><a href="coffee.html">Buy me a coffee</a></nav>
+      </header>
+      <div class="intro">
+        <img class="icon" src="images/icon-280.webp" width="140" height="140" alt="DiskCanopy icon">
+        <h1>See what fills your Mac’s disk&nbsp;–<br>and what can safely go.</h1>
+        <p class="lead">DiskCanopy is a free disk space analyzer. It maps every folder on your Mac, explains the ones you don't recognize, and helps you clean up without guessing.</p>
+        <!-- Update the file name with every release (Tools/release.sh prints it). -->
+        <a class="button" href="downloads/DiskCanopy.dmg">Download for Mac</a>
+        <div class="meta">Free · macOS 15 or later · Apple silicon and Intel</div>
+      </div>
+      <img class="shot" src="images/treemap.webp" srcset="images/treemap-960.webp 960w, images/treemap.webp 1600w" sizes="(max-width: 1040px) calc(100vw - 48px), 960px" width="1600" height="1000" fetchpriority="high" alt="A treemap of system frameworks: every rectangle is a file, sized by how much space it takes.">
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <div class="wrap">
+        <h2>The whole disk at a glance</h2>
+        <p class="sub">Every rectangle is a file, sized by the space it takes; folders frame what's inside. Big things stand out at once, no matter how deep they hide.</p>
+        <div class="features">
+          <div class="feature">
+            <div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M12 3v18M12 11h9M16.5 11v10M3 14h9"/></svg></div>
+            <h3>Treemap and folder list</h3>
+            <p>Click in the map or the list, zoom into any folder, color by file type, and Quick Look anything.</p>
+          </div>
+          <div class="feature">
+            <div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><circle cx="12" cy="7.5" r="0.6" fill="currentColor"/></svg></div>
+            <h3>Knows what folders are</h3>
+            <p>Explains more than 130 folders that macOS, apps and tools create: what they hold, whether they come back by themselves, and what to do about them.</p>
+          </div>
+          <div class="feature">
+            <div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></svg></div>
+            <h3>Recommendations you can check</h3>
+            <p>Forgotten device backups, downloaded updates, caches and leftovers of apps you no longer use – each with the reason and the exact folders.</p>
+          </div>
+          <div class="feature">
+            <div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.8 12.2l2.2 2.2 4.4-4.6"/></svg></div>
+            <h3>Careful cleanup</h3>
+            <p>Collect items, review them, then move them to the Trash. Only caches and logs may be deleted at once, and every action is logged.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <h2>Knows what's on your disk</h2>
+        <p class="sub">From system folders and app data to the gigabytes developer tools leave behind: DiskCanopy recognizes them, tells you which are safe to remove, and can run a tool's own cleanup command – with a preview first where the tool has one. The list keeps growing; a few examples – the <a href="folders.html">Folder Guide</a> lists them all:</p>
+        <ul class="knows">
+          <li>macOS <span>swap, system logs, downloaded updates, Time Machine snapshots</span></li>
+          <li>Apps <span>caches, containers, Application Support</span></li>
+          <li>Photos, Mail and Messages <span>libraries, attachments and downloads</span></li>
+          <li>iCloud Drive <span>what is stored locally and what only in the cloud</span></li>
+          <li>Device backups <span>old iPhone and iPad backups</span></li>
+          <li>Browsers <span>Chrome and the web caches of Electron apps</span></li>
+          <li>Music and media <span>Spotify, Adobe and Ableton caches</span></li>
+          <li>Games <span>Steam, Unity, Godot</span></li>
+          <li>AI tools <span>Ollama and LM Studio models</span></li>
+          <li>Developer tools <span>Xcode, Android Studio, JetBrains IDEs</span></li>
+          <li>Package managers <span>Homebrew, npm, pip, Cargo, Go</span></li>
+          <li>Docker <span>disk image and build cache</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Private by design</h2>
+        <p class="sub">DiskCanopy reads file names and sizes to draw the map. Nothing leaves your Mac: no account, no analytics, no uploads. The only network request is the optional check for updates.</p>
+        <dl class="faq">
+          <dt>Why does it ask for Full Disk Access?</dt>
+          <dd>macOS hides folders such as Mail, Messages and other apps' data from every app. Without access DiskCanopy skips them, so their size is missing from the map. You can scan without it.</dd>
+          <dt>Can it delete something important?</dt>
+          <dd>Nothing is removed without your confirmation, and by default everything goes to the Trash first. DiskCanopy refuses system folders, your home folder's standard folders and whole volumes.</dd>
+          <dt>Is it really free?</dt>
+          <dd>Yes. If it freed some space for you, you can <a href="coffee.html">buy me a coffee</a>.</dd>
+          <dt>Is DiskCanopy an alternative to Disk Inventory X?</dt>
+          <dd>Yes. DiskCanopy is a new app inspired by it, with the classic cushion treemap as an option. Disk Inventory X is an Intel app: on Macs with Apple silicon it runs through Rosetta 2, which Apple is phasing out after macOS 27. DiskCanopy runs natively on both and is not affiliated with Disk Inventory X.</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="sibling">
+      <div class="wrap">
+        <div class="sibling-card">
+          <img src="images/roomyroll.png" width="72" height="72" loading="lazy" alt="Roomyroll icon">
+          <div class="sibling-text">
+            <h2>Phone or tablet full, too?</h2>
+            <p>Roomyroll, from the same developer, helps you free up space on your iPhone, iPad and Android devices.</p>
+          </div>
+          <div class="sibling-actions">
+            <a class="button secondary" href="https://www.roomyroll.com">Discover Roomyroll</a>
+            <p class="store-links"><a href="https://apps.apple.com/app/id6831703259">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.nowdev.roomyroll">Google Play</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="wrap">
+    <footer class="site">
+      <div><a href="coffee.html">Buy me a coffee</a><a href="folders.html">Folder Guide</a><a href="privacy.html">Privacy Policy</a><a href="legal.html">Legal notice</a></div>
+      <div>© 2026 Philipp Nowak</div>
+    </footer>
+  </div>
+</body>
+</html>

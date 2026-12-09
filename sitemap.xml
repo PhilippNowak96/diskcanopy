@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://philippnowak96.github.io/diskcanopy/</loc>
+  </url>
+  <url>
+    <loc>https://philippnowak96.github.io/diskcanopy/folders.html</loc>
+  </url>
+  <url>
+    <loc>https://philippnowak96.github.io/diskcanopy/coffee.html</loc>
+  </url>
+  <url>
+    <loc>https://philippnowak96.github.io/diskcanopy/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://philippnowak96.github.io/diskcanopy/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://philippnowak96.github.io/diskcanopy/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://philippnowak96.github.io/diskcanopy/datenschutz.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://philippnowak96.github.io/diskcanopy/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://philippnowak96.github.io/diskcanopy/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://philippnowak96.github.io/diskcanopy/legal.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://philippnowak96.github.io/diskcanopy/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://philippnowak96.github.io/diskcanopy/legal.html"/>
+  </url>
+  <url>
+    <loc>https://philippnowak96.github.io/diskcanopy/impressum.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://philippnowak96.github.io/diskcanopy/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://philippnowak96.github.io/diskcanopy/legal.html"/>
+  </url>
+</urlset>
