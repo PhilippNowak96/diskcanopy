@@ -1,6 +1,4 @@
-# DiskCanopy
-
-**See what fills your Mac's disk – and what can safely go.**
+<a href="https://philippnowak96.github.io/diskcanopy/"><img src="images/og-image.jpg" alt="DiskCanopy – See what fills your disk, and what can safely go." width="100%"></a>
 
 DiskCanopy is a free disk space analyzer for macOS. It maps every folder as a treemap, explains the folders you don't recognize, and helps you clean up without guessing.
 
@@ -31,9 +29,3 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). In short:
 - **Bugs and ideas for the app**: [open an issue](https://github.com/PhilippNowak96/diskcanopy/issues/new/choose).
 - **A folder DiskCanopy doesn't know, or explains wrongly**: that goes to [diskcanopy-rules](https://github.com/PhilippNowak96/diskcanopy-rules), where you can open an issue or a pull request.
 - **Support the project**: [buy me a coffee](https://philippnowak96.github.io/diskcanopy/coffee.html).
-
-## Privacy and legal
-
-[Privacy Policy](https://philippnowak96.github.io/diskcanopy/privacy.html) · [Datenschutzerklärung](https://philippnowak96.github.io/diskcanopy/datenschutz.html) · [Legal notice](https://philippnowak96.github.io/diskcanopy/legal.html)
-
-DiskCanopy is free to download and use. The app itself is not open source; the [folder rules](https://github.com/PhilippNowak96/diskcanopy-rules) are MIT-licensed.
